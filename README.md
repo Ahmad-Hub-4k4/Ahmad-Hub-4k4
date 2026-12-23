@@ -24,7 +24,7 @@ An offline Android app for following a 26-week cybersecurity study plan, with da
 
 `Kotlin` `Jetpack Compose` `Room`
 
-**Coursework:** [C++ OOP lab](https://github.com/Ahmad-Hub-4k4/OOP_AsterickNamePatteren_WaqasAhmad), console drawing with classes and loops.
+**Coursework:** [C++ OOP lab](https://github.com/Ahmad-Hub-4k4/cpp-console-name-pattern), console drawing with classes and loops.
 
 ## Interests
 
