@@ -16,7 +16,16 @@ Helps students compare their CV with a job description and practise for the inte
 - Runs a five-question mock interview with a review of each answer
 - Has 221 automated tests, including one that checks a user cannot reach another user's data
 
-`Next.js` `TypeScript` `Supabase` `Gemini API` · Code: [pull request #1](https://github.com/Ahmad-Hub-4k4/Interview-mock-test-pro/pull/1) · Earlier prototype in `Python` and `Streamlit`
+`Next.js` `TypeScript` `Supabase` `Gemini API` · Code in the [`web` folder](https://github.com/Ahmad-Hub-4k4/Interview-mock-test-pro/tree/main/web) · Earlier prototype in `Python` and `Streamlit`
+
+### [Falah Cyber Academy](https://falah-cyber-academy.waqasahmad4k4.workers.dev) (live)
+
+A free 28-week cybersecurity course for complete beginners, in simple English.
+
+- Daily lessons, Saturday labs and Sunday projects, where each finished step opens the next
+- Student accounts and saved progress with Supabase and Row Level Security
+
+`HTML` `CSS` `JavaScript` `Supabase` `Cloudflare Workers`
 
 ### Apna Makan (private repository)
 
